@@ -1,0 +1,267 @@
+<svg width="1400" height="900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&amp;display=swap');
+      
+      .hero-text { 
+        font-family: 'Poppins', sans-serif; 
+        font-weight: 800; 
+        font-size: 52px; 
+        fill: #1a1a2e;
+        text-anchor: middle;
+      }
+      .sub-text { 
+        font-family: 'Poppins', sans-serif; 
+        font-weight: 600; 
+        font-size: 18px; 
+        fill: #666;
+        text-anchor: middle;
+      }
+      .category-title { 
+        font-family: 'Poppins', sans-serif; 
+        font-weight: 700; 
+        font-size: 22px; 
+        text-anchor: middle;
+      }
+      .skill-tag { 
+        font-family: 'Poppins', sans-serif; 
+        font-weight: 600; 
+        font-size: 13px; 
+        text-anchor: middle;
+      }
+      .icon-text {
+        font-size: 36px;
+        text-anchor: middle;
+      }
+      
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.7; }
+      }
+      
+      .animated { animation: pulse 3s ease-in-out infinite; }
+    </style>
+    
+    <!-- Vibrant Gradients -->
+    <linearGradient id="g-purple-pink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#EC4899;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="g-blue-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="g-green-emerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10B981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#34D399;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="g-orange-red" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F59E0B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#EF4444;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="g-pink-rose" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#EC4899;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F43F5E;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="g-indigo-purple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366F1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="g-cyan-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#06B6D4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0EA5E9;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="g-yellow-orange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FBBF24;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F59E0B;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Radial gradient for central glow -->
+    <radialGradient id="central-glow">
+      <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Filters -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <filter id="shadow-soft">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8"/>
+      <feOffset dx="0" dy="4" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.2"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <filter id="shadow-deep">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+      <feOffset dx="0" dy="6" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.25"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1400" height="900" fill="#FAFBFC"/>
+  
+  <!-- Decorative background elements -->
+  <circle cx="700" cy="450" r="400" fill="url(#central-glow)"/>
+  
+  <!-- Orbital rings (decorative) -->
+  <circle cx="700" cy="450" r="320" fill="none" stroke="#E5E7EB" stroke-width="1" opacity="0.3"/>
+  <circle cx="700" cy="450" r="280" fill="none" stroke="#E5E7EB" stroke-width="1" opacity="0.3"/>
+  <circle cx="700" cy="450" r="240" fill="none" stroke="#E5E7EB" stroke-width="1" opacity="0.3"/>
+  
+  <!-- Flowing connection lines -->
+  <path d="M 700 450 Q 550 250, 350 200" stroke="url(#g-purple-pink)" stroke-width="2" fill="none" opacity="0.3"/>
+  <path d="M 700 450 Q 850 250, 1050 200" stroke="url(#g-blue-cyan)" stroke-width="2" fill="none" opacity="0.3"/>
+  <path d="M 700 450 Q 350 450, 200 450" stroke="url(#g-green-emerald)" stroke-width="2" fill="none" opacity="0.3"/>
+  <path d="M 700 450 Q 1050 450, 1200 450" stroke="url(#g-orange-red)" stroke-width="2" fill="none" opacity="0.3"/>
+  <path d="M 700 450 Q 550 650, 350 700" stroke="url(#g-pink-rose)" stroke-width="2" fill="none" opacity="0.3"/>
+  <path d="M 700 450 Q 850 650, 1050 700" stroke="url(#g-indigo-purple)" stroke-width="2" fill="none" opacity="0.3"/>
+  
+  <!-- Title Section -->
+  <text x="700" y="90" class="hero-text">💫 Technical Universe</text>
+  <text x="700" y="120" class="sub-text">Where Skills Meet Innovation</text>
+  
+  <!-- Center Core - Main Identity -->
+  <circle cx="700" cy="450" r="85" fill="url(#g-purple-pink)" filter="url(#shadow-deep)"/>
+  <text x="700" y="440" style="font-family: Poppins; font-weight: 800; font-size: 20px; fill: white; text-anchor: middle;">SHUBHAM</text>
+  <text x="700" y="465" style="font-family: Poppins; font-weight: 700; font-size: 16px; fill: white; text-anchor: middle;">PARETA</text>
+  <text x="700" y="485" style="font-family: Poppins; font-weight: 600; font-size: 12px; fill: rgba(255,255,255,0.8); text-anchor: middle;">Full Stack Dev</text>
+  
+  <!-- Skill Orbitals - Creative Circular Arrangement -->
+  
+  <!-- Frontend - Top Left -->
+  <g transform="translate(280, 180)">
+    <ellipse cx="0" cy="0" rx="140" ry="90" fill="url(#g-purple-pink)" filter="url(#shadow-soft)" transform="rotate(-15)"/>
+    <text x="0" y="-45" class="icon-text">🎨</text>
+    <text x="0" y="-10" class="category-title" fill="white">Frontend</text>
+    <text x="-55" y="15" class="skill-tag" fill="rgba(255,255,255,0.95)">Angular</text>
+    <text x="0" y="15" class="skill-tag" fill="rgba(255,255,255,0.95)">React</text>
+    <text x="50" y="15" class="skill-tag" fill="rgba(255,255,255,0.95)">Next.js</text>
+    <text x="-40" y="35" class="skill-tag" fill="rgba(255,255,255,0.95)">TypeScript</text>
+    <text x="35" y="35" class="skill-tag" fill="rgba(255,255,255,0.95)">JavaScript</text>
+  </g>
+  
+  <!-- Backend - Top Right -->
+  <g transform="translate(1120, 180)">
+    <ellipse cx="0" cy="0" rx="140" ry="90" fill="url(#g-green-emerald)" filter="url(#shadow-soft)" transform="rotate(15)"/>
+    <text x="0" y="-45" class="icon-text">⚙️</text>
+    <text x="0" y="-10" class="category-title" fill="white">Backend</text>
+    <text x="-50" y="15" class="skill-tag" fill="rgba(255,255,255,0.95)">Node.js</text>
+    <text x="0" y="15" class="skill-tag" fill="rgba(255,255,255,0.95)">Express</text>
+    <text x="50" y="15" class="skill-tag" fill="rgba(255,255,255,0.95)">gRPC</text>
+    <text x="-40" y="35" class="skill-tag" fill="rgba(255,255,255,0.95)">GraphQL</text>
+    <text x="35" y="35" class="skill-tag" fill="rgba(255,255,255,0.95)">Spring</text>
+  </g>
+  
+  <!-- Cloud & AWS - Middle Left -->
+  <g transform="translate(180, 450)">
+    <ellipse cx="0" cy="0" rx="120" ry="100" fill="url(#g-blue-cyan)" filter="url(#shadow-soft)"/>
+    <text x="0" y="-50" class="icon-text">☁️</text>
+    <text x="0" y="-15" class="category-title" fill="white">Cloud &amp; AWS</text>
+    <text x="-35" y="8" class="skill-tag" fill="rgba(255,255,255,0.95)">Lambda</text>
+    <text x="30" y="8" class="skill-tag" fill="rgba(255,255,255,0.95)">Gateway</text>
+    <text x="-45" y="28" class="skill-tag" fill="rgba(255,255,255,0.95)">S3</text>
+    <text x="-15" y="28" class="skill-tag" fill="rgba(255,255,255,0.95)">SQS</text>
+    <text x="15" y="28" class="skill-tag" fill="rgba(255,255,255,0.95)">SNS</text>
+    <text x="45" y="28" class="skill-tag" fill="rgba(255,255,255,0.95)">Step</text>
+    <text x="0" y="48" class="skill-tag" fill="rgba(255,255,255,0.95)">Serverless</text>
+  </g>
+  
+  <!-- Databases - Middle Right -->
+  <g transform="translate(1220, 450)">
+    <ellipse cx="0" cy="0" rx="120" ry="100" fill="url(#g-cyan-blue)" filter="url(#shadow-soft)"/>
+    <text x="0" y="-50" class="icon-text">🗄️</text>
+    <text x="0" y="-15" class="category-title" fill="white">Databases</text>
+    <text x="-40" y="8" class="skill-tag" fill="rgba(255,255,255,0.95)">MongoDB</text>
+    <text x="30" y="8" class="skill-tag" fill="rgba(255,255,255,0.95)">MySQL</text>
+    <text x="-30" y="28" class="skill-tag" fill="rgba(255,255,255,0.95)">Redis</text>
+    <text x="30" y="28" class="skill-tag" fill="rgba(255,255,255,0.95)">Elasticsearch</text>
+    <text x="0" y="48" class="skill-tag" fill="rgba(255,255,255,0.95)">Redis Stack</text>
+  </g>
+  
+  <!-- AI & ML - Bottom Left -->
+  <g transform="translate(280, 720)">
+    <ellipse cx="0" cy="0" rx="140" ry="90" fill="url(#g-pink-rose)" filter="url(#shadow-soft)" transform="rotate(15)"/>
+    <text x="0" y="-45" class="icon-text">🤖</text>
+    <text x="0" y="-10" class="category-title" fill="white">AI &amp; ML</text>
+    <text x="-50" y="15" class="skill-tag" fill="rgba(255,255,255,0.95)">OpenAI</text>
+    <text x="10" y="15" class="skill-tag" fill="rgba(255,255,255,0.95)">Llama 3.1</text>
+    <text x="-40" y="35" class="skill-tag" fill="rgba(255,255,255,0.95)">Groq</text>
+    <text x="15" y="35" class="skill-tag" fill="rgba(255,255,255,0.95)">Prompt Eng</text>
+  </g>
+  
+  <!-- Real-Time - Bottom Right -->
+  <g transform="translate(1120, 720)">
+    <ellipse cx="0" cy="0" rx="140" ry="90" fill="url(#g-orange-red)" filter="url(#shadow-soft)" transform="rotate(-15)"/>
+    <text x="0" y="-45" class="icon-text">🔄</text>
+    <text x="0" y="-10" class="category-title" fill="white">Real-Time</text>
+    <text x="-50" y="15" class="skill-tag" fill="rgba(255,255,255,0.95)">Socket.IO</text>
+    <text x="10" y="15" class="skill-tag" fill="rgba(255,255,255,0.95)">WebSockets</text>
+    <text x="-35" y="35" class="skill-tag" fill="rgba(255,255,255,0.95)">Bull Queue</text>
+    <text x="30" y="35" class="skill-tag" fill="rgba(255,255,255,0.95)">Event-Driven</text>
+  </g>
+  
+  <!-- Specialty Pills - Bottom -->
+  <g transform="translate(700, 820)">
+    <!-- Microservices -->
+    <rect x="-280" y="0" width="130" height="40" rx="20" fill="url(#g-indigo-purple)" filter="url(#shadow-soft)"/>
+    <text x="-215" y="25" class="skill-tag" fill="white">🏗️ Microservices</text>
+    
+    <!-- DevOps -->
+    <rect x="-140" y="0" width="100" height="40" rx="20" fill="url(#g-yellow-orange)" filter="url(#shadow-soft)"/>
+    <text x="-90" y="25" class="skill-tag" fill="white">🛠️ DevOps</text>
+    
+    <!-- REST APIs -->
+    <rect x="-30" y="0" width="105" height="40" rx="20" fill="url(#g-green-emerald)" filter="url(#shadow-soft)"/>
+    <text x="22" y="25" class="skill-tag" fill="white">🌐 REST APIs</text>
+    
+    <!-- OAuth2 -->
+    <rect x="85" y="0" width="90" height="40" rx="20" fill="url(#g-blue-cyan)" filter="url(#shadow-soft)"/>
+    <text x="130" y="25" class="skill-tag" fill="white">🔐 OAuth2</text>
+    
+    <!-- Stripe/Twilio -->
+    <rect x="185" y="0" width="120" height="40" rx="20" fill="url(#g-pink-rose)" filter="url(#shadow-soft)"/>
+    <text x="245" y="25" class="skill-tag" fill="white">💳 Integrations</text>
+  </g>
+  
+  <!-- Decorative dots and accents -->
+  <circle cx="500" cy="300" r="6" fill="#8B5CF6" opacity="0.4" class="animated"/>
+  <circle cx="900" cy="300" r="6" fill="#10B981" opacity="0.4" class="animated"/>
+  <circle cx="500" cy="600" r="6" fill="#EC4899" opacity="0.4" class="animated"/>
+  <circle cx="900" cy="600" r="6" fill="#F59E0B" opacity="0.4" class="animated"/>
+  
+  <circle cx="400" cy="450" r="4" fill="#06B6D4" opacity="0.5"/>
+  <circle cx="1000" cy="450" r="4" fill="#EF4444" opacity="0.5"/>
+  <circle cx="700" cy="250" r="4" fill="#8B5CF6" opacity="0.5"/>
+  <circle cx="700" cy="650" r="4" fill="#10B981" opacity="0.5"/>
+  
+  <!-- Stats Footer -->
+  <text x="700" y="885" style="font-family: Poppins; font-weight: 600; font-size: 14px; fill: #9CA3AF; text-anchor: middle;">
+    3 Years Experience • Cloud Native • AI-Powered Solutions
+  </text>
+</svg>

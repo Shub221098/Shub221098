@@ -1,0 +1,260 @@
+<svg width="1400" height="900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&amp;display=swap');
+      
+      .title-text { 
+        font-family: 'Inter', 'Segoe UI', Arial, sans-serif; 
+        font-weight: 800; 
+        font-size: 48px; 
+        fill: #1a1a2e;
+        text-anchor: middle;
+      }
+      .category-text { 
+        font-family: 'Inter', 'Segoe UI', Arial, sans-serif; 
+        font-weight: 700; 
+        font-size: 20px; 
+        text-anchor: middle;
+      }
+      .skill-text { 
+        font-family: 'Inter', 'Segoe UI', Arial, sans-serif; 
+        font-weight: 600; 
+        font-size: 14px; 
+        text-anchor: middle;
+      }
+      .glow { 
+        filter: drop-shadow(0 0 10px rgba(99, 102, 241, 0.5));
+      }
+    </style>
+    
+    <!-- Gradients for modern look -->
+    <linearGradient id="grad-purple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="grad-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="grad-green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#43e97b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#38f9d7;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="grad-orange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fa709a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fee140;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="grad-pink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f093fb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5576c;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="grad-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="grad-violet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a8edea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fed6e3;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="grad-yellow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffecd2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fcb69f;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Radial gradient for background -->
+    <radialGradient id="bg-gradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f8f9fa;stop-opacity:1" />
+    </radialGradient>
+    
+    <!-- Filter for depth -->
+    <filter id="depth-shadow">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+      <feOffset dx="0" dy="4" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.3"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <filter id="glow-effect">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1400" height="900" fill="url(#bg-gradient)"/>
+  
+  <!-- Decorative circles in background -->
+  <circle cx="100" cy="100" r="150" fill="url(#grad-purple)" opacity="0.05"/>
+  <circle cx="1300" cy="200" r="180" fill="url(#grad-blue)" opacity="0.05"/>
+  <circle cx="200" cy="800" r="120" fill="url(#grad-green)" opacity="0.05"/>
+  <circle cx="1250" cy="750" r="140" fill="url(#grad-pink)" opacity="0.05"/>
+  
+  <!-- Title -->
+  <text x="700" y="70" class="title-text">⚡ Technical Expertise ⚡</text>
+  
+  <!-- Hexagonal Grid Layout -->
+  
+  <!-- Row 1: Frontend + AI/ML -->
+  <!-- Frontend Section -->
+  <g transform="translate(150, 150)">
+    <rect x="0" y="0" width="280" height="260" rx="20" fill="url(#grad-purple)" filter="url(#depth-shadow)"/>
+    <text x="140" y="35" class="category-text" fill="white">🎨 Frontend</text>
+    <rect x="20" y="55" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="77" y="80" class="skill-text" fill="white">Angular</text>
+    <rect x="145" y="55" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="202" y="80" class="skill-text" fill="white">React</text>
+    <rect x="20" y="103" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="77" y="128" class="skill-text" fill="white">Next.js</text>
+    <rect x="145" y="103" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="202" y="128" class="skill-text" fill="white">TypeScript</text>
+    <rect x="20" y="151" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="77" y="176" class="skill-text" fill="white">JavaScript</text>
+    <rect x="145" y="151" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="202" y="176" class="skill-text" fill="white">HTML/CSS</text>
+    <rect x="82" y="199" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="139" y="224" class="skill-text" fill="white">Responsive</text>
+  </g>
+  
+  <!-- AI/ML Section -->
+  <g transform="translate(490, 150)">
+    <rect x="0" y="0" width="280" height="260" rx="20" fill="url(#grad-pink)" filter="url(#depth-shadow)"/>
+    <text x="140" y="35" class="category-text" fill="white">🤖 AI &amp; ML</text>
+    <rect x="20" y="55" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="77" y="80" class="skill-text" fill="white">OpenAI API</text>
+    <rect x="145" y="55" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="202" y="80" class="skill-text" fill="white">Llama 3.1</text>
+    <rect x="20" y="103" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="77" y="128" class="skill-text" fill="white">Groq</text>
+    <rect x="145" y="103" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="202" y="128" class="skill-text" fill="white">Prompt Eng</text>
+    <rect x="20" y="151" width="240" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="140" y="176" class="skill-text" fill="white">Context Retention</text>
+    <rect x="20" y="199" width="240" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="140" y="224" class="skill-text" fill="white">AI Integration</text>
+  </g>
+  
+  <!-- Backend Section -->
+  <g transform="translate(830, 150)">
+    <rect x="0" y="0" width="280" height="260" rx="20" fill="url(#grad-green)" filter="url(#depth-shadow)"/>
+    <text x="140" y="35" class="category-text" fill="white">⚙️ Backend</text>
+    <rect x="20" y="55" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="77" y="80" class="skill-text" fill="white">Node.js</text>
+    <rect x="145" y="55" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="202" y="80" class="skill-text" fill="white">Express.js</text>
+    <rect x="20" y="103" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="77" y="128" class="skill-text" fill="white">GraphQL</text>
+    <rect x="145" y="103" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="202" y="128" class="skill-text" fill="white">gRPC</text>
+    <rect x="20" y="151" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="77" y="176" class="skill-text" fill="white">Spring Boot</text>
+    <rect x="145" y="151" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="202" y="176" class="skill-text" fill="white">REST APIs</text>
+    <rect x="82" y="199" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="139" y="224" class="skill-text" fill="white">Microservices</text>
+  </g>
+  
+  <!-- Row 2: Cloud, Databases, Real-Time -->
+  <!-- Cloud Section -->
+  <g transform="translate(150, 460)">
+    <rect x="0" y="0" width="280" height="260" rx="20" fill="url(#grad-blue)" filter="url(#depth-shadow)"/>
+    <text x="140" y="35" class="category-text" fill="white">☁️ Cloud &amp; AWS</text>
+    <rect x="20" y="55" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="77" y="80" class="skill-text" fill="white">Lambda</text>
+    <rect x="145" y="55" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="202" y="80" class="skill-text" fill="white">API Gateway</text>
+    <rect x="20" y="103" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="77" y="128" class="skill-text" fill="white">S3</text>
+    <rect x="145" y="103" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="202" y="128" class="skill-text" fill="white">SQS</text>
+    <rect x="20" y="151" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="77" y="176" class="skill-text" fill="white">SNS</text>
+    <rect x="145" y="151" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="202" y="176" class="skill-text" fill="white">Step Func</text>
+    <rect x="82" y="199" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="139" y="224" class="skill-text" fill="white">Serverless</text>
+  </g>
+  
+  <!-- Databases Section -->
+  <g transform="translate(490, 460)">
+    <rect x="0" y="0" width="280" height="260" rx="20" fill="url(#grad-cyan)" filter="url(#depth-shadow)"/>
+    <text x="140" y="35" class="category-text" fill="white">🗄️ Databases</text>
+    <rect x="20" y="55" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="77" y="80" class="skill-text" fill="white">MongoDB</text>
+    <rect x="145" y="55" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="202" y="80" class="skill-text" fill="white">MySQL</text>
+    <rect x="20" y="103" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="77" y="128" class="skill-text" fill="white">Redis</text>
+    <rect x="145" y="103" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="202" y="128" class="skill-text" fill="white">Elasticsearch</text>
+    <rect x="20" y="151" width="240" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="140" y="176" class="skill-text" fill="white">Redis Stack</text>
+    <rect x="20" y="199" width="240" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="140" y="224" class="skill-text" fill="white">Data Optimization</text>
+  </g>
+  
+  <!-- Real-Time Section -->
+  <g transform="translate(830, 460)">
+    <rect x="0" y="0" width="280" height="260" rx="20" fill="url(#grad-orange)" filter="url(#depth-shadow)"/>
+    <text x="140" y="35" class="category-text" fill="white">🔄 Real-Time</text>
+    <rect x="20" y="55" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="77" y="80" class="skill-text" fill="white">Socket.IO</text>
+    <rect x="145" y="55" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="202" y="80" class="skill-text" fill="white">WebSockets</text>
+    <rect x="20" y="103" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="77" y="128" class="skill-text" fill="white">Bull Queue</text>
+    <rect x="145" y="103" width="115" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="202" y="128" class="skill-text" fill="white">Event-Driven</text>
+    <rect x="20" y="151" width="240" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="140" y="176" class="skill-text" fill="white">Async Processing</text>
+    <rect x="20" y="199" width="240" height="38" rx="8" fill="rgba(255,255,255,0.25)"/>
+    <text x="140" y="224" class="skill-text" fill="white">Live Streaming</text>
+  </g>
+  
+  <!-- Row 3: Tools & Integration -->
+  <g transform="translate(320, 770)">
+    <rect x="0" y="0" width="380" height="100" rx="20" fill="url(#grad-violet)" filter="url(#depth-shadow)"/>
+    <text x="190" y="35" class="category-text" fill="#333">🛠️ DevOps &amp; Tools</text>
+    <rect x="20" y="50" width="80" height="35" rx="6" fill="rgba(255,255,255,0.4)"/>
+    <text x="60" y="73" class="skill-text" fill="#333">Git</text>
+    <rect x="110" y="50" width="80" height="35" rx="6" fill="rgba(255,255,255,0.4)"/>
+    <text x="150" y="73" class="skill-text" fill="#333">JIRA</text>
+    <rect x="200" y="50" width="80" height="35" rx="6" fill="rgba(255,255,255,0.4)"/>
+    <text x="240" y="73" class="skill-text" fill="#333">Postman</text>
+    <rect x="290" y="50" width="70" height="35" rx="6" fill="rgba(255,255,255,0.4)"/>
+    <text x="325" y="73" class="skill-text" fill="#333">PM2</text>
+  </g>
+  
+  <g transform="translate(750, 770)">
+    <rect x="0" y="0" width="380" height="100" rx="20" fill="url(#grad-yellow)" filter="url(#depth-shadow)"/>
+    <text x="190" y="35" class="category-text" fill="#333">🔗 Integrations</text>
+    <rect x="20" y="50" width="70" height="35" rx="6" fill="rgba(255,255,255,0.4)"/>
+    <text x="55" y="73" class="skill-text" fill="#333">Stripe</text>
+    <rect x="100" y="50" width="70" height="35" rx="6" fill="rgba(255,255,255,0.4)"/>
+    <text x="135" y="73" class="skill-text" fill="#333">Twilio</text>
+    <rect x="180" y="50" width="90" height="35" rx="6" fill="rgba(255,255,255,0.4)"/>
+    <text x="225" y="73" class="skill-text" fill="#333">SendGrid</text>
+    <rect x="280" y="50" width="80" height="35" rx="6" fill="rgba(255,255,255,0.4)"/>
+    <text x="320" y="73" class="skill-text" fill="#333">OAuth2</text>
+  </g>
+  
+  <!-- Accent elements -->
+  <circle cx="700" cy="450" r="5" fill="#667eea" opacity="0.6"/>
+  <circle cx="750" cy="480" r="4" fill="#4facfe" opacity="0.6"/>
+  <circle cx="650" cy="470" r="3" fill="#43e97b" opacity="0.6"/>
+</svg>

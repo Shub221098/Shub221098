@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shubham Pareta - Skills Mindmap</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .mindmap-container {
+            position: relative;
+            width: 1200px;
+            height: 800px;
+        }
+
+        svg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+
+        .node {
+            position: absolute;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 16px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            z-index: 1;
+            white-space: nowrap;
+        }
+
+        .node:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+        }
+
+        .center-node {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #0000ff 0%, #0066ff 100%);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            padding: 20px;
+            box-shadow: 0 4px 16px rgba(0,0,255,0.3);
+        }
+
+        /* Frontend - Yellow/Lime */
+        .frontend-category { background: linear-gradient(135deg, #e8ff00 0%, #d4ff00 100%); color: #000; }
+        .frontend-skill { background: linear-gradient(135deg, #f0ff50 0%, #e0ff30 100%); color: #000; }
+
+        /* Backend - Green/Lime */
+        .backend-category { background: linear-gradient(135deg, #90ff00 0%, #80ff00 100%); color: #000; }
+        .backend-skill { background: linear-gradient(135deg, #a0ff40 0%, #90ff30 100%); color: #000; }
+
+        /* Cloud & AWS - Purple/Violet */
+        .cloud-category { background: linear-gradient(135deg, #b366ff 0%, #9955ff 100%); color: #fff; }
+        .cloud-skill { background: linear-gradient(135deg, #c580ff 0%, #b366ff 100%); color: #fff; }
+
+        /* Tools - Pink/Magenta */
+        .tools-category { background: linear-gradient(135deg, #ff66cc 0%, #ff4db8 100%); color: #fff; }
+        .tools-skill { background: linear-gradient(135deg, #ff80d5 0%, #ff66cc 100%); color: #fff; }
+
+        /* AI & ML - Purple */
+        .ai-category { background: linear-gradient(135deg, #cc66ff 0%, #b84dff 100%); color: #fff; }
+        .ai-skill { background: linear-gradient(135deg, #dd80ff 0%, #cc66ff 100%); color: #fff; }
+
+        /* Databases - Teal/Cyan */
+        .database-category { background: linear-gradient(135deg, #00cccc 0%, #00b3b3 100%); color: #fff; }
+        .database-skill { background: linear-gradient(135deg, #33dddd 0%, #00cccc 100%); color: #fff; }
+
+        /* Expertise - Pink */
+        .expertise-category { background: linear-gradient(135deg, #ff66aa 0%, #ff4d99 100%); color: #fff; }
+        .expertise-skill { background: linear-gradient(135deg, #ff80bb 0%, #ff66aa 100%); color: #fff; }
+
+        /* Real-Time - Orange */
+        .realtime-category { background: linear-gradient(135deg, #ff9933 0%, #ff8800 100%); color: #fff; }
+        .realtime-skill { background: linear-gradient(135deg, #ffaa55 0%, #ff9933 100%); color: #fff; }
+
+        line {
+            stroke-width: 3;
+            stroke-linecap: round;
+        }
+
+        .line-frontend { stroke: #d4ff00; }
+        .line-backend { stroke: #80ff00; }
+        .line-cloud { stroke: #9955ff; }
+        .line-tools { stroke: #ff4db8; }
+        .line-ai { stroke: #b84dff; }
+        .line-database { stroke: #00b3b3; }
+        .line-expertise { stroke: #ff4d99; }
+        .line-realtime { stroke: #ff8800; }
+    </style>
+</head>
+<body>
+    <div class="mindmap-container">
+        <svg id="connections"></svg>
+        
+        <!-- Center Node -->
+        <div class="node center-node" style="left: 500px; top: 300px;">
+            Shubham Pareta
+        </div>
+
+        <!-- Frontend Branch (Right Top) -->
+        <div class="node frontend-category" style="left: 780px; top: 180px;">Frontend</div>
+        <div class="node frontend-skill" style="left: 900px; top: 80px;">Angular</div>
+        <div class="node frontend-skill" style="left: 1000px; top: 140px;">React</div>
+        <div class="node frontend-skill" style="left: 950px; top: 220px;">Next.js</div>
+        <div class="node frontend-skill" style="left: 1020px; top: 280px;">TypeScript</div>
+
+        <!-- Backend Branch (Right Bottom) -->
+        <div class="node backend-category" style="left: 780px; top: 380px;">Backend</div>
+        <div class="node backend-skill" style="left: 950px; top: 340px;">Node.js</div>
+        <div class="node backend-skill" style="left: 1000px; top: 400px;">Express.js</div>
+        <div class="node backend-skill" style="left: 950px; top: 460px;">GraphQL</div>
+        <div class="node backend-skill" style="left: 900px; top: 520px;">gRPC</div>
+
+        <!-- Cloud & AWS Branch (Bottom Right) -->
+        <div class="node cloud-category" style="left: 650px; top: 550px;">Cloud & AWS</div>
+        <div class="node cloud-skill" style="left: 750px; top: 620px;">Lambda</div>
+        <div class="node cloud-skill" style="left: 650px; top: 670px;">API Gateway</div>
+        <div class="node cloud-skill" style="left: 550px; top: 640px;">S3, SQS, SNS</div>
+        <div class="node cloud-skill" style="left: 480px; top: 580px;">Serverless</div>
+
+        <!-- Databases Branch (Bottom Left) -->
+        <div class="node database-category" style="left: 350px; top: 550px;">Databases</div>
+        <div class="node database-skill" style="left: 250px; top: 620px;">MongoDB</div>
+        <div class="node database-skill" style="left: 150px; top: 580px;">MySQL</div>
+        <div class="node database-skill" style="left: 100px; top: 500px;">Redis</div>
+        <div class="node database-skill" style="left: 200px; top: 460px;">Elasticsearch</div>
+
+        <!-- Real-Time Branch (Left Bottom) -->
+        <div class="node realtime-category" style="left: 220px; top: 350px;">Real-Time</div>
+        <div class="node realtime-skill" style="left: 80px; top: 380px;">Socket.IO</div>
+        <div class="node realtime-skill" style="left: 50px; top: 310px;">WebSockets</div>
+        <div class="node realtime-skill" style="left: 80px; top: 240px;">Bull Queue</div>
+
+        <!-- Tools Branch (Left Top) -->
+        <div class="node tools-category" style="left: 280px; top: 180px;">Tools</div>
+        <div class="node tools-skill" style="left: 150px; top: 140px;">Git & GitHub</div>
+        <div class="node tools-skill" style="left: 100px; top: 200px;">JIRA</div>
+        <div class="node tools-skill" style="left: 150px; top: 260px;">Postman</div>
+        <div class="node tools-skill" style="left: 200px; top: 80px;">VS Code</div>
+
+        <!-- AI & ML Branch (Top) -->
+        <div class="node ai-category" style="left: 500px; top: 80px;">AI & ML</div>
+        <div class="node ai-skill" style="left: 400px; top: 20px;">OpenAI API</div>
+        <div class="node ai-skill" style="left: 550px; top: 10px;">Llama 3.1</div>
+        <div class="node ai-skill" style="left: 680px; top: 30px;">Groq</div>
+        <div class="node ai-skill" style="left: 630px; top: 100px;">Prompt Eng.</div>
+
+        <!-- Expertise Branch (Top Right) -->
+        <div class="node expertise-category" style="left: 450px; top: 580px;">Expertise</div>
+        <div class="node expertise-skill" style="left: 350px; top: 680px;">Microservices</div>
+        <div class="node expertise-skill" style="left: 480px; top: 700px;">Event-Driven</div>
+        <div class="node expertise-skill" style="left: 600px; top: 720px;">REST APIs</div>
+    </div>
+
+    <script>
+        function drawLine(x1, y1, x2, y2, className) {
+            const svg = document.getElementById('connections');
+            const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+            line.setAttribute('x1', x1);
+            line.setAttribute('y1', y1);
+            line.setAttribute('x2', x2);
+            line.setAttribute('y2', y2);
+            line.setAttribute('class', className);
+            svg.appendChild(line);
+        }
+
+        // Center coordinates
+        const centerX = 600;
+        const centerY = 400;
+
+        // Frontend connections
+        drawLine(centerX, centerY, 880, 280, 'line-frontend');
+        drawLine(880, 280, 1000, 180, 'line-frontend');
+        drawLine(880, 280, 1100, 240, 'line-frontend');
+        drawLine(880, 280, 1050, 320, 'line-frontend');
+        drawLine(880, 280, 1120, 380, 'line-frontend');
+
+        // Backend connections
+        drawLine(centerX, centerY, 880, 480, 'line-backend');
+        drawLine(880, 480, 1050, 440, 'line-backend');
+        drawLine(880, 480, 1100, 500, 'line-backend');
+        drawLine(880, 480, 1050, 560, 'line-backend');
+        drawLine(880, 480, 1000, 620, 'line-backend');
+
+        // Cloud & AWS connections
+        drawLine(centerX, centerY, 750, 650, 'line-cloud');
+        drawLine(750, 650, 850, 720, 'line-cloud');
+        drawLine(750, 650, 750, 770, 'line-cloud');
+        drawLine(750, 650, 650, 740, 'line-cloud');
+        drawLine(750, 650, 580, 680, 'line-cloud');
+
+        // Databases connections
+        drawLine(centerX, centerY, 450, 650, 'line-database');
+        drawLine(450, 650, 350, 720, 'line-database');
+        drawLine(450, 650, 250, 680, 'line-database');
+        drawLine(450, 650, 200, 600, 'line-database');
+        drawLine(450, 650, 300, 560, 'line-database');
+
+        // Real-Time connections
+        drawLine(centerX, centerY, 320, 450, 'line-realtime');
+        drawLine(320, 450, 180, 480, 'line-realtime');
+        drawLine(320, 450, 150, 410, 'line-realtime');
+        drawLine(320, 450, 180, 340, 'line-realtime');
+
+        // Tools connections
+        drawLine(centerX, centerY, 380, 280, 'line-tools');
+        drawLine(380, 280, 250, 240, 'line-tools');
+        drawLine(380, 280, 200, 300, 'line-tools');
+        drawLine(380, 280, 250, 360, 'line-tools');
+        drawLine(380, 280, 300, 180, 'line-tools');
+
+        // AI & ML connections
+        drawLine(centerX, centerY, 600, 180, 'line-ai');
+        drawLine(600, 180, 500, 120, 'line-ai');
+        drawLine(600, 180, 650, 110, 'line-ai');
+        drawLine(600, 180, 780, 130, 'line-ai');
+        drawLine(600, 180, 730, 200, 'line-ai');
+
+        // Expertise connections
+        drawLine(centerX, centerY, 550, 680, 'line-expertise');
+        drawLine(550, 680, 450, 780, 'line-expertise');
+        drawLine(550, 680, 580, 800, 'line-expertise');
+        drawLine(550, 680, 700, 820, 'line-expertise');
+    </script>
+</body>
+</html>
